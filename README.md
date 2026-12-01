@@ -14,6 +14,7 @@ Apresentação do pitch: https://ruizgios.github.io/Destrava/pitch/ (setas para 
 | Arquivo | O que tem |
 | --- | --- |
 | `Destrava_Entrega_Final.pdf` | Relatório completo: resumo, Lean Canvas atualizado, análise financeira, documentação do MVP com prints e pesquisas |
+| `Destrava_Lean_Canvas.pdf` | Folha única para a banca: Lean Canvas e QR code do site |
 | `Destrava_Pesquisa_Qualitativa.xlsx` | Respostas das entrevistas individuais, codificação e resumo |
 | `Destrava_Pesquisa_Quantitativa.xlsx` | 77 respostas do Google Forms (sem nomes) e resumo com fórmulas |
 | `Destrava_Planilha_Financeira.xlsx` | Custos e receitas com fórmulas: investimento inicial, custo por aula, custos fixos, projeção de 36 meses em 3 cenários, sensibilidade, Fator R, CAC e LTV |
